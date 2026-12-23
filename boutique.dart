@@ -2,7 +2,7 @@ import 'dart:io';
 
 // base de données
 List<Map<String, dynamic>> inventaire = [
-  {'nom': 'Ordinateur', 'prix': 800.0, 'quantite': 5},
+  {}
 ];
  
 
@@ -85,7 +85,7 @@ void ajouterProduit() {
     return;
   }
 
-  // Vérification 
+  // Mise à jour de la quantité du produit si il existait déjà dans l inventaire .
   bool produitExiste = false;
   for (var produit in inventaire) {
     if (produit['nom'].toString().toLowerCase() == nom.trim().toLowerCase()) {
