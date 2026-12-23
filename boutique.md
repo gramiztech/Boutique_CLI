@@ -41,3 +41,18 @@ L'inventaire est stocké en mémoire sous forme de liste de dictionnaires
 * Sauvegarder et charger l'inventaire depuis un fichier **JSON** pour conserver les données après fermeture.
 * Ajouter une option pour **supprimer un produit** ou **modifier son prix**.
 * Enregistrer un historique des ventes.
+
+## Prérequis
+
+* [Dart SDK](https://dart.dev/get-dart) installé sur votre machine.
+
+## Installation et exécution
+
+1. Clonez ou téléchargez ce projet.
+2. Placez-vous dans le dossier du projet.
+3. Lancez l'application :
+
+```bash
+dart run boutique.dart
+```
+*(Remplacez `boutique.dart` par le nom réel de votre fichier source, par exemple `bin/boutique_cli.dart`.)*
